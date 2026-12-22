@@ -514,6 +514,30 @@
    "last_checked": "2026-12-22"
   },
   {
+   "id": "science-cocktails-2027-01-20",
+   "source": "science-cocktails",
+   "type": "lecture",
+   "title": "Science & Cocktails: The Science of the New",
+   "speaker": "Vittorio Loreto",
+   "start": "2027-01-20T19:30",
+   "end": null,
+   "sessions": null,
+   "venue": "Tolhuistuin (Club)",
+   "city": "Amsterdam",
+   "topics": [
+    "society",
+    "physics"
+   ],
+   "language": "en",
+   "price": "from €7.50",
+   "registration": null,
+   "status": "confirmed",
+   "note": "Doors 19:00, live music 19:30, talk 20:30.",
+   "url": "https://www.paradiso.nl/programma/science-cocktails-the-science-of-the-new/2959382",
+   "first_seen": "2026-12-22",
+   "last_checked": "2026-12-22"
+  },
+  {
    "id": "boerhaave-2027-01-21",
    "source": "boerhaave",
    "type": "lecture",
@@ -1652,6 +1676,30 @@
    "status": "confirmed",
    "note": "",
    "url": "https://www.volkssterrenwachtamsterdam.nl/index.php/lectures",
+   "first_seen": "2026-12-22",
+   "last_checked": "2026-12-22"
+  },
+  {
+   "id": "science-cocktails-2027-04-20",
+   "source": "science-cocktails",
+   "type": "lecture",
+   "title": "Science & Cocktails: Fungal networks and the wave nature of life",
+   "speaker": "Tom Shimizu",
+   "start": "2027-04-20",
+   "end": null,
+   "sessions": null,
+   "venue": "Tolhuistuin (Club)",
+   "city": "Amsterdam",
+   "topics": [
+    "biology",
+    "physics"
+   ],
+   "language": "en",
+   "price": null,
+   "registration": null,
+   "status": "confirmed",
+   "note": "With live music and cocktails.",
+   "url": "https://www.scienceandcocktails.org/en/events/amsterdam/fungal-networks-and-the-wave-nature-of-life-science-cocktails-fungal-networks-and-the-wave-nature-of-life",
    "first_seen": "2026-12-22",
    "last_checked": "2026-12-22"
   },

@@ -133,6 +133,14 @@ topics = ["general"]
 active = true
 notes = "A test gave an old copy (2020-2022): check the years before using anything."
 
+[science-cocktails]
+name = "Science & Cocktails Amsterdam"
+url = "https://www.scienceandcocktails.org/en/events/amsterdam"
+city = "Amsterdam"
+topics = ["physics", "biology", "computing", "society"]
+active = true
+notes = "In English, with live music. The date stands above each title. Times and prices are on paradiso.nl; music usually starts at 19:30 and the talk at 20:30. Venue differs: Tolhuistuin or Paradiso."
+
 # --- Archaeology and antiquity ---
 [rmo]
 name = "Rijksmuseum van Oudheden"
