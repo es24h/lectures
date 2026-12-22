@@ -138,7 +138,7 @@ button[aria-pressed=true]::before{content:'✓ '}
 #count{color:var(--mut);font-size:.9rem;margin-left:auto}
 h2{font-size:1.15rem;margin:30px 0 4px;padding-bottom:4px;border-bottom:1px solid var(--line)}
 ul{list-style:none;margin:0;padding:0}
-li{display:grid;grid-template-columns:5.4rem 1fr;gap:12px;padding:11px 0;border-bottom:1px dashed var(--line)}
+li{display:grid;grid-template-columns:5.8rem 1fr;gap:12px;padding:11px 0;border-bottom:1px dashed var(--line)}
 li:last-child{border-bottom:0}
 li.past,li.cancelled{opacity:.55}
 li.cancelled .title{text-decoration:line-through}
@@ -157,28 +157,30 @@ footer{margin-top:40px;color:var(--mut);font-size:.85rem}
 
 JS = """
 (function(){
-  var KEY='lecture-topics', topics=Array.from(document.querySelectorAll('[data-topic]')), up=document.getElementById('upcoming');
+  var KEY='lecture-topics', topics=Array.from(document.querySelectorAll('[data-topic]')), up=document.getElementById('upcoming'), ams=document.getElementById('ams');
   function set(b,on){b.setAttribute('aria-pressed',String(on))}
   function on(b){return b.getAttribute('aria-pressed')==='true'}
   try{var saved=JSON.parse(localStorage.getItem(KEY));
     if(Array.isArray(saved)) topics.forEach(function(b){set(b,saved.indexOf(b.dataset.topic)>=0)});}catch(e){}
+  try{set(ams,localStorage.getItem('lecture-amsterdam')==='1')}catch(e){}
   function apply(){
     var now=new Date().toLocaleString('sv-SE',{timeZone:'Europe/Amsterdam'}).slice(0,16).replace(' ','T');
     var chosen=topics.filter(on).map(function(b){return b.dataset.topic}), n=0;
     document.querySelectorAll('li').forEach(function(li){
       var past=li.dataset.until<now;
       li.classList.toggle('past',past);
-      li.hidden=(on(up)&&past)||!li.dataset.topics.split(' ').some(function(t){return chosen.indexOf(t)>=0});
+      li.hidden=(on(up)&&past)||(on(ams)&&li.dataset.city&&li.dataset.city!=='Amsterdam')||!li.dataset.topics.split(' ').some(function(t){return chosen.indexOf(t)>=0});
       if(!li.hidden&&li.dataset.until!=='9999') n++;
     });
     document.querySelectorAll('section').forEach(function(s){s.hidden=!s.querySelector('li:not([hidden])')});
     document.getElementById('count').textContent=n+(n===1?' event':' events');
     document.getElementById('empty').hidden=n>0;
   }
-  function save(){try{localStorage.setItem(KEY,JSON.stringify(topics.filter(on).map(function(b){return b.dataset.topic})))}catch(e){} apply()}
+  function save(){try{localStorage.setItem(KEY,JSON.stringify(topics.filter(on).map(function(b){return b.dataset.topic})));localStorage.setItem('lecture-amsterdam',on(ams)?'1':'0')}catch(e){} apply()}
   topics.forEach(function(b){b.addEventListener('click',function(){set(b,!on(b));save()})});
   document.getElementById('all').addEventListener('click',function(){topics.forEach(function(b){set(b,true)});save()});
-  document.getElementById('reset').addEventListener('click',function(){topics.forEach(function(b){set(b,b.dataset.default==='1')});save()});
+  document.getElementById('reset').addEventListener('click',function(){topics.forEach(function(b){set(b,b.dataset.default==='1')});set(ams,false);save()});
+  ams.addEventListener('click',function(){set(ams,!on(ams));save()});
   up.addEventListener('click',function(){set(up,!on(up));apply()});
   apply(); setInterval(apply,60000);
 })();
@@ -203,7 +205,7 @@ def item(l, sources):
     notes = [dates, f"Registration: {l['registration']}." if l["registration"] else "", l["note"] or ""]
     note = " ".join(x for x in notes if x)
     src = sources[l["source"]]["name"]
-    return (f"<li class='{esc(l['status'])}' data-topics='{esc(' '.join(l['topics']))}' data-until='{until}'>"
+    return (f"<li class='{esc(l['status'])}' data-topics='{esc(' '.join(l['topics']))}' data-until='{until}' data-city='{esc(l['city'])}'>"
             f"<div class=when><b>{day(start)}</b>{esc(time)}</div><div>"
             f"<a class=title href='{esc(l['url'])}' rel=noopener>{esc(l['title'])}</a>{tags}"
             f"<div class=meta>{meta}</div>" + (f"<div class=note>{esc(note)}</div>" if note else "")
@@ -242,8 +244,8 @@ def page(data, sources):
 <h1>Public lectures</h1>
 <p class=sub>In and around Amsterdam, Utrecht, Leiden and The Hague · updated {u:%a} {u.day} {u:%b %Y}</p>
 <nav class=filters aria-label='Filter by subject'>{buttons}</nav>
-<div class='filters tools'><button id=upcoming aria-pressed=true>Upcoming only</button><button id=all>Select all</button><button id=reset>Reset</button><span id=count aria-live=polite></span></div>
-<p id=empty class=empty hidden>Nothing to show. Select more subjects.</p>
+<div class='filters tools'><button id=upcoming aria-pressed=true>Upcoming only</button><button id=ams aria-pressed=false>Amsterdam only</button><button id=all>Select all</button><button id=reset>Reset</button><span id=count aria-live=polite></span></div>
+<p id=empty class=empty hidden>Nothing to show. Select more subjects or switch off a filter.</p>
 {body}
 <footer>Updated every Sunday. Check the organiser's page before you go.<br>Sources: {src}</footer>
 </main><script>{JS}</script></body></html>
