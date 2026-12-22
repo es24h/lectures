@@ -1,0 +1,183 @@
+# Sources for the lecture agenda. One [block] per source; the block name is its id.
+#   url     page(s) to read each week        city    default city
+#   topics  usual topics (a hint only)       active  false = skip this source
+#   notes   anything that helps when reading the page
+
+# --- Astronomy ---
+[pannekoek]
+name = "Anton Pannekoek Institute (UvA)"
+url = "https://api.uva.nl/nl/nieuwslijst/agenda-api"
+city = "Amsterdam"
+topics = ["astronomy"]
+active = true
+notes = "Skip events meant for children."
+
+[volkssterrenwacht-amsterdam]
+name = "Volkssterrenwacht Amsterdam"
+url = "https://www.volkssterrenwachtamsterdam.nl/index.php/lectures"
+city = "Amsterdam"
+topics = ["astronomy"]
+active = true
+notes = "Monthly on Mondays. Page 2 is ?start=4. Some lectures are not about astronomy."
+
+[oude-sterrewacht]
+name = "Oude Sterrewacht Leiden"
+url = "https://www.universiteitleiden.nl/oudesterrewacht/agenda"
+city = "Leiden"
+topics = ["astronomy"]
+active = true
+notes = "Monthly evening (Avondje Sterrewacht); Kaiser spring lectures in March. Address not tested yet."
+
+[kring-minnaert]
+name = "Sterrenkundige Kring Minnaert"
+url = "https://www.kringminnaert.nl/agenda/"
+city = "Utrecht"
+topics = ["astronomy"]
+active = true
+notes = "Usually at Sonnenborgh; joint lectures with Natuurkundig Gezelschap are in the Koningsberger building."
+
+[sterrenwacht-mn]
+name = "Sterrenwacht Midden-Nederland"
+url = "https://sterrenwacht-mn.nl/agenda/"
+city = "Amersfoort"
+topics = ["astronomy"]
+active = true
+notes = "Agenda has no venue; see each event's own page."
+
+[sonnenborgh]
+name = "Sonnenborgh"
+url = "https://www.sonnenborgh.nl/"
+city = "Utrecht"
+topics = ["astronomy", "earth"]
+active = true
+notes = "Not read yet: find the agenda page and put its address here."
+
+[astronomie-nl]
+name = "Astronomie.nl"
+url = "https://www.astronomie.nl/agenda"
+city = ""
+topics = ["astronomy"]
+active = true
+notes = "National. Often repeats events from other sources: prefer the organiser's own page."
+
+# --- Physics and science in general ---
+[ngu]
+name = "Natuurkundig Gezelschap Utrecht"
+url = "https://ngu.sites.uu.nl/"
+city = "Utrecht"
+topics = ["physics"]
+active = true
+notes = "Page has a browser check, so it cannot be read. Joint lectures are on Kring Minnaert's agenda."
+
+[diligentia]
+name = "Diligentia"
+url = "https://natuurwetenschappen-diligentia.nl/lezingen/programma/"
+city = "Den Haag"
+topics = ["physics", "chemistry", "biology", "medicine", "astronomy"]
+active = true
+notes = "Mondays 20:00-21:15. Hall ticket 5 euro, livestream 3 euro."
+
+[teylers]
+name = "Teylers Museum"
+url = "https://teylersmuseum.nl/nl/zien-en-doen/winterlezingen-2026-2027"
+city = "Haarlem"
+topics = ["general", "history"]
+active = true
+notes = "Address is per season; also look for other lectures at the museum."
+
+[boerhaave]
+name = "Rijksmuseum Boerhaave"
+url = "https://www.rijksmuseumboerhaave.nl/activiteiten"
+city = "Leiden"
+topics = ["general", "medicine", "history"]
+active = true
+notes = "Skip children's workshops and expert meetings."
+
+[sg-utrecht]
+name = "Studium Generale Utrecht"
+url = "https://www.sg.uu.nl/agenda"
+city = "Utrecht"
+topics = ["general", "society"]
+active = true
+notes = "Spring programme 2027 is announced in the first week of January."
+
+[sg-leiden]
+name = "Studium Generale Leiden"
+url = "https://www.universiteitleiden.nl/studium-generale/agenda"
+city = "Leiden"
+topics = ["general", "society"]
+active = true
+notes = "Per month: ?year=2027&month=1. Also /studium-generale/programma. Some lectures are in Den Haag. Skip PhD defences."
+
+[sg-delft]
+name = "Studium Generale TU Delft"
+url = "https://www.sg.tudelft.nl/"
+city = "Delft"
+topics = ["technology", "general"]
+active = true
+notes = "Not read yet: check the address."
+
+[spui25]
+name = "SPUI25"
+url = "https://www.spui25.nl/"
+city = "Amsterdam"
+topics = ["society", "history"]
+active = true
+notes = "Skip art and literature."
+
+[knaw]
+name = "KNAW"
+url = "https://www.knaw.nl/bijeenkomsten"
+city = "Amsterdam"
+topics = ["general"]
+active = true
+notes = "A test gave an old copy (2020-2022): check the years before using anything."
+
+# --- Archaeology and antiquity ---
+[rmo]
+name = "Rijksmuseum van Oudheden"
+url = "https://www.rmo.nl/uw-bezoek/activiteiten/"
+city = "Leiden"
+topics = ["archaeology"]
+active = true
+notes = "Times are on each event's own page. Skip children's activities."
+
+[allard-pierson]
+name = "Allard Pierson"
+url = "https://www.allardpierson.nl/en/calendar"
+city = "Amsterdam"
+topics = ["archaeology", "history"]
+active = true
+notes = "Vindplaats Live is missing here but is listed at archeo-nieuws."
+
+[ex-oriente-lux]
+name = "Ex Oriente Lux"
+url = "https://www.exorientelux.nl/lezingen/"
+city = ""
+topics = ["archaeology"]
+active = true
+notes = "National: keep only cities within the region."
+
+[klassiek-verbond]
+name = "Nederlands Klassiek Verbond"
+url = "https://nederlandsklassiekverbond.nl/afdelingen-agenda/"
+city = ""
+topics = ["archaeology"]
+active = true
+notes = "National. Could not be fetched in December 2026; try again, and use web search if it still fails. The date stands above its title."
+
+[awn]
+name = "AWN"
+url = "https://awn-archeologie.nl/agenda/lezingen/"
+city = ""
+topics = ["archaeology"]
+active = true
+notes = "National: keep only the region. Page 2: /page/2/. Times are on each event's own page."
+
+[archeo-nieuws]
+name = "Archeo-nieuws"
+url = "https://archeo-nieuws.nl/agenda/"
+city = ""
+topics = ["archaeology"]
+active = true
+notes = "Collects events from others, incl. Huis van Hilde (Castricum), whose own site may not be read automatically."
