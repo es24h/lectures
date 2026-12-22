@@ -33,11 +33,13 @@ TOPICS = {
     "technology": "Technology",
 }
 DEFAULT = ["archaeology", "physics", "astronomy"]
-TYPES = {"lecture": "", "debate": "Debate", "book": "Book talk",
+TYPES = {"lecture": "", "series": "Series", "debate": "Debate", "book": "Book talk",
          "stargazing": "Stargazing", "activity": "Activity"}
 STATUS = {"confirmed": "", "tentative": "To be confirmed", "full": "Fully booked", "cancelled": "Cancelled"}
-FIELDS = ["id", "source", "type", "title", "speaker", "start", "end", "venue", "city", "topics", "language",
+FIELDS = ["id", "source", "type", "title", "speaker", "start", "end", "sessions", "venue", "city", "topics", "language",
           "price", "registration", "status", "note", "url", "first_seen", "last_checked"]
+ONLINE = ["source", "title", "speaker", "topics", "language", "url", "first_seen"]
+HOVO_CHANNEL = "https://www.youtube.com/c/HOVOAmsterdamVrijeUniversiteit"
 WHEN = re.compile(r"\d{4}-\d\d-\d\d(T\d\d:\d\d)?")
 
 
@@ -77,6 +79,12 @@ def check(data, sources):
             bad(f"bad start {l['start']}")
         elif l["end"] is not None and (not is_when(l["end"]) or l["end"] < l["start"]):
             bad(f"bad end {l['end']}")
+        s = l["sessions"]
+        if (l["type"] == "series") != bool(s):
+            bad("'sessions' must be filled for a series and null otherwise")
+        elif s and (not all(is_when(x) for x in s) or s != sorted(s) or s[0] != l["start"]
+                    or not l["end"] or l["end"][:10] != s[-1][:10]):
+            bad("sessions must be dates in order, from start to end")
         for f in ("first_seen", "last_checked"):
             if not is_when(l[f]):
                 bad(f"bad {f}")
@@ -88,6 +96,17 @@ def check(data, sources):
         if key in seen:
             bad(f"looks the same as {seen[key]}")
         seen[key] = name
+    urls = set()
+    for o in data["online"]:
+        name = f"online '{o.get('title')}'"
+        if set(o) != set(ONLINE):
+            errors.append(f"{name}: fields must be {ONLINE}")
+            continue
+        if o["source"] not in sources or not o["topics"] or set(o["topics"]) - set(TOPICS):
+            errors.append(f"{name}: unknown source or topics")
+        if not re.match(r"https?://", o["url"]) or o["url"] in urls:
+            errors.append(f"{name}: bad or repeated url")
+        urls.add(o["url"])
     return errors
 
 
@@ -150,7 +169,7 @@ JS = """
       var past=li.dataset.until<now;
       li.classList.toggle('past',past);
       li.hidden=(on(up)&&past)||!li.dataset.topics.split(' ').some(function(t){return chosen.indexOf(t)>=0});
-      if(!li.hidden) n++;
+      if(!li.hidden&&li.dataset.until!=='9999') n++;
     });
     document.querySelectorAll('section').forEach(function(s){s.hidden=!s.querySelector('li:not([hidden])')});
     document.getElementById('count').textContent=n+(n===1?' event':' events');
@@ -180,7 +199,8 @@ def item(l, sources):
                     ("English" if l["language"] == "en" else "", "")) if t)
     place = l["city"] if not l["venue"] else f"{l['venue']}, {l['city']}"
     meta = " · ".join(esc(x) for x in (l["speaker"], place, l["price"]) if x)
-    notes = [f"Registration: {l['registration']}." if l["registration"] else "", l["note"] or ""]
+    dates = "Dates: " + ", ".join(day(s) for s in l["sessions"]) + "." if l["sessions"] else ""
+    notes = [dates, f"Registration: {l['registration']}." if l["registration"] else "", l["note"] or ""]
     note = " ".join(x for x in notes if x)
     src = sources[l["source"]]["name"]
     return (f"<li class='{esc(l['status'])}' data-topics='{esc(' '.join(l['topics']))}' data-until='{until}'>"
@@ -191,12 +211,26 @@ def item(l, sources):
             f"</div></li>")
 
 
+def online(items, sources):
+    if not items:
+        return ""
+    rows = "\n".join(
+        f"<li data-topics='{esc(' '.join(o['topics']))}' data-until='9999'><div class=when>Video</div><div>"
+        f"<a class=title href='{esc(o['url'])}' rel=noopener>{esc(o['title'])}</a>"
+        f"<div class=meta>{esc(o['speaker'] or '')}</div>"
+        f"<div class=topics>{esc(' · '.join(TOPICS[t] for t in o['topics']))} "
+        f"<span class=note>via {esc(sources[o['source']]['name'])}</span></div></div></li>" for o in items)
+    return (f"<section><h2>Free online, any time</h2><ul>\n{rows}\n</ul>"
+            f"<p class=note><a href='{HOVO_CHANNEL}' rel=noopener>More free short lectures on HOVO's YouTube channel</a></p></section>")
+
+
 def page(data, sources):
     months = {}
     for l in data["lectures"]:
         months.setdefault(l["start"][:7], []).append(l)
     body = "\n".join(f"<section><h2>{dt.date.fromisoformat(m + '-01'):%B %Y}</h2><ul>\n"
                      + "\n".join(item(l, sources) for l in ls) + "\n</ul></section>" for m, ls in months.items())
+    body += "\n" + online(data["online"], sources)
     buttons = "".join(f"<button data-topic={t} data-default={int(t in DEFAULT)} "
                       f"aria-pressed={str(t in DEFAULT).lower()}>{esc(n)}</button>" for t, n in TOPICS.items())
     src = ", ".join(f"<a href='{esc(s['url'])}' rel=noopener>{esc(s['name'])}</a>" for s in sources.values() if s["active"])
@@ -224,7 +258,7 @@ def main():
     errors = check(data, sources)
     if errors:
         sys.exit("\n".join(errors))
-    print(f"OK: {len(data['lectures'])} lectures, {len(sources)} sources")
+    print(f"OK: {len(data['online'])} online, {len(data['lectures'])} lectures, {len(sources)} sources")
     if "--check" in sys.argv:
         return
     data["lectures"].sort(key=lambda l: (l["start"], l["id"]))

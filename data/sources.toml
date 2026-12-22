@@ -181,3 +181,28 @@ city = ""
 topics = ["archaeology"]
 active = true
 notes = "Collects events from others, incl. Huis van Hilde (Castricum), whose own site may not be read automatically."
+
+# --- Other ---
+[museon-omniversum]
+name = "Museon-Omniversum"
+url = "https://denhaag.com/nl/agenda/museon-omniversum-lezingen"
+city = "Den Haag"
+topics = ["astronomy", "biology", "history"]
+active = true
+notes = "Monday lectures are listed here. Also read https://www.museon-omniversum.nl/films (Govert Schilling, Star Party). Skip music and art."
+
+[stadsarchief]
+name = "Stadsarchief Amsterdam"
+url = "https://www.museum.nl/en/stadsarchief-amsterdam/lecture/lezingenreeks-meesterwerk-amsterdam"
+city = "Amsterdam"
+topics = ["history"]
+active = true
+notes = "Page of one series, until 3 March 2027. After that look for new lectures."
+
+[hovo]
+name = "HOVO Amsterdam (VU)"
+url = "https://vu.nl/nl/onderwijs/meer-over/hovo-extra-programma"
+city = "Amsterdam"
+topics = ["general"]
+active = true
+notes = "ONLY what is free, never paid courses or study days. Free live lectures, also online ones such as the yearly Flitscollegedag in August, go in 'lectures' (city Amsterdam or Online). Free short videos (flitscolleges) go in 'online'; the YouTube channel page cannot be read, so find them with web search."
