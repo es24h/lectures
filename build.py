@@ -124,7 +124,7 @@ CSS = """
 html{background:var(--bg)}
 /* fixed layer instead of background-attachment, which iPhones ignore */
 body::before{content:'';position:fixed;top:0;left:0;right:0;height:100vh;height:100lvh;z-index:-1;
-background:linear-gradient(rgba(8,10,18,.76),rgba(8,10,18,.76)),url(hubble-xdf.jpg) center/cover no-repeat}
+background:linear-gradient(rgba(8,10,18,.62),rgba(8,10,18,.62)),url(veil-nebula.jpg) center/cover no-repeat}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 body{margin:0;color:var(--fg);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
@@ -250,7 +250,7 @@ def page(data, sources):
 <div class='filters tools'><button id=upcoming aria-pressed=true>Upcoming only</button><button id=ams aria-pressed=false>Amsterdam only</button><button id=all>Select all</button><button id=reset>Reset</button><span id=count aria-live=polite></span></div>
 <p id=empty class=empty hidden>Nothing to show. Select more subjects or switch off a filter.</p>
 {body}
-<footer>Updated every Sunday. Check the organiser's page before you go.<br>Sources: {src}<br>Background: Hubble eXtreme Deep Field, NASA/ESA</footer>
+<footer>Updated every Sunday. Check the organiser's page before you go.<br>Sources: {src}<br>Background: Veil Nebula by Hubble. NASA, ESA, and the Hubble Heritage (STScI/AURA)-ESA/Hubble Collaboration; J. Hester (Arizona State University)</footer>
 </main><script>{JS}</script></body></html>
 """
 

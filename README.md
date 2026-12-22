@@ -37,7 +37,7 @@ A scheduled Claude task runs every week in the night from Saturday to Sunday. It
 
 `online` in the same file – free lectures to watch at any time (now HOVO's short videos), shown at the bottom of the page: `source`, `title`, `speaker`, `topics`, `language`, `url`, `first_seen`. Add new ones; remove one only if the video is gone.
 
-`docs/hubble-xdf.jpg` – background photo: Hubble eXtreme Deep Field (NASA/ESA, 2012), free to use.
+`docs/veil-nebula.jpg` – background photo: [Veil Nebula, segment 3](https://science.nasa.gov/asset/hubble/veil-nebula-segment-3/) (Hubble, 2007). Keep the credit in the footer.
 
 ## By hand
 
