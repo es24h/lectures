@@ -26,7 +26,7 @@ url = "https://www.universiteitleiden.nl/oudesterrewacht/agenda"
 city = "Leiden"
 topics = ["astronomy"]
 active = true
-notes = "Monthly evening (Avondje Sterrewacht); Kaiser spring lectures in March. Address not tested yet."
+notes = "Monthly evening (Avondje Sterrewacht); Kaiser spring lectures in March. Address works, but may give an old copy; the pages per month are closed to automated reading (robots.txt)."
 
 [kring-minnaert]
 name = "Sterrenkundige Kring Minnaert"
@@ -46,11 +46,11 @@ notes = "Agenda has no venue; see each event's own page."
 
 [sonnenborgh]
 name = "Sonnenborgh"
-url = "https://www.sonnenborgh.nl/"
+url = "https://www.sonnenborgh.nl/agenda"
 city = "Utrecht"
 topics = ["astronomy", "earth"]
 active = true
-notes = "Not read yet: find the agenda page and put its address here."
+notes = "Lists mostly weekly or monthly recurring items without dates (stargazing Thu/Fri for adults, see /sterrenkijkavonden); these are not entered one by one. Look for dated lectures."
 
 [astronomie-nl]
 name = "Astronomie.nl"
@@ -107,15 +107,15 @@ url = "https://www.universiteitleiden.nl/studium-generale/agenda"
 city = "Leiden"
 topics = ["general", "society"]
 active = true
-notes = "Per month: ?year=2027&month=1. Also /studium-generale/programma. Some lectures are in Den Haag. Skip PhD defences."
+notes = "The pages per month (?year=2027&month=1) are closed to automated reading (robots.txt), so only the current month is read. Also /studium-generale/programma. Some lectures are in Den Haag. Skip PhD defences."
 
 [sg-delft]
 name = "Studium Generale TU Delft"
-url = "https://www.sg.tudelft.nl/"
+url = "https://www.tudelft.nl/sg/events"
 city = "Delft"
 topics = ["technology", "general"]
 active = true
-notes = "Not read yet: check the address."
+notes = "sg.tudelft.nl now redirects here. In December 2026 WebFetch gave an old copy (October): check the dates."
 
 [spui25]
 name = "SPUI25"
