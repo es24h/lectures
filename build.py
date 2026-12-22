@@ -120,18 +120,21 @@ def day(s):
 
 
 CSS = """
-:root{--bg:#fbfaf7;--fg:#1d1b18;--mut:#6d675e;--line:#e4e0d8;--card:#fff;--acc:#1f5f8b;--warn:#a1262b}
-@media (prefers-color-scheme:dark){:root{--bg:#161513;--fg:#ece8e1;--mut:#a39d93;--line:#2c2a26;--card:#1e1c19;--acc:#7db7e0;--warn:#ef7b7f}}
+:root{color-scheme:dark;--bg:#080a12;--fg:#f1eee8;--mut:#bdb9b2;--line:rgba(255,255,255,.2);--card:rgba(8,10,18,.55);--acc:#93c7ee;--warn:#ff9a9d}
+html{background:var(--bg)}
+/* fixed layer instead of background-attachment, which iPhones ignore */
+body::before{content:'';position:fixed;top:0;left:0;right:0;height:100vh;height:100lvh;z-index:-1;
+background:linear-gradient(rgba(8,10,18,.76),rgba(8,10,18,.76)),url(hubble-xdf.jpg) center/cover no-repeat}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+body{margin:0;color:var(--fg);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
 main{max-width:760px;margin:0 auto;padding:28px 18px 60px}
 h1{font-size:1.6rem;margin:0 0 4px;letter-spacing:-.01em}
 .sub{color:var(--mut);margin:0 0 18px}
 .filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 10px}
 button{font:inherit;font-size:.9rem;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:5px 14px;cursor:pointer}
 button[aria-pressed]::before{content:'○ '}
-button[aria-pressed=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+button[aria-pressed=true]{background:var(--fg);color:#080a12;border-color:var(--fg)}
 button[aria-pressed=true]::before{content:'✓ '}
 .tools{align-items:center;margin-bottom:24px}
 .tools button:not([aria-pressed]){border-color:transparent;background:none;text-decoration:underline;padding:5px 6px}
@@ -239,15 +242,15 @@ def page(data, sources):
     u = dt.date.fromisoformat(data["updated"])
     return f"""<!DOCTYPE html><html lang=en><head><meta charset=utf-8>
 <meta name=viewport content='width=device-width,initial-scale=1'>
-<title>Public lectures</title><meta name=description content='Public science lectures in and around Amsterdam, Utrecht, Leiden and The Hague'>
+<title>Science lectures and events</title><meta name=theme-color content='#080a12'><meta name=description content='Public science lectures in and around Amsterdam, Utrecht, Leiden and The Hague'>
 <style>{CSS}</style></head><body><main>
-<h1>Public lectures</h1>
+<h1>Science lectures and events</h1>
 <p class=sub>In and around Amsterdam, Utrecht, Leiden and The Hague · updated {u:%a} {u.day} {u:%b %Y}</p>
 <nav class=filters aria-label='Filter by subject'>{buttons}</nav>
 <div class='filters tools'><button id=upcoming aria-pressed=true>Upcoming only</button><button id=ams aria-pressed=false>Amsterdam only</button><button id=all>Select all</button><button id=reset>Reset</button><span id=count aria-live=polite></span></div>
 <p id=empty class=empty hidden>Nothing to show. Select more subjects or switch off a filter.</p>
 {body}
-<footer>Updated every Sunday. Check the organiser's page before you go.<br>Sources: {src}</footer>
+<footer>Updated every Sunday. Check the organiser's page before you go.<br>Sources: {src}<br>Background: Hubble eXtreme Deep Field, NASA/ESA</footer>
 </main><script>{JS}</script></body></html>
 """
 

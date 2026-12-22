@@ -1,4 +1,4 @@
-# Public lectures
+# Science lectures and events
 
 An agenda of public science lectures in and around Amsterdam, Utrecht, Leiden and The Hague, with a filter by subject. Served by GitHub Pages from `docs/`.
 
@@ -36,6 +36,8 @@ A scheduled Claude task runs every week in the night from Saturday to Sunday. It
 | `first_seen`, `last_checked` | dates |
 
 `online` in the same file – free lectures to watch at any time (now HOVO's short videos), shown at the bottom of the page: `source`, `title`, `speaker`, `topics`, `language`, `url`, `first_seen`. Add new ones; remove one only if the video is gone.
+
+`docs/hubble-xdf.jpg` – background photo: Hubble eXtreme Deep Field (NASA/ESA, 2012), free to use.
 
 ## By hand
 
