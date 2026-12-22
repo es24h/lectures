@@ -188,7 +188,15 @@ url = "https://archeo-nieuws.nl/agenda/"
 city = ""
 topics = ["archaeology"]
 active = true
-notes = "Collects events from others, incl. Huis van Hilde (Castricum), whose own site may not be read automatically."
+notes = "Collects events from others. Its links can be out of date: test them and prefer the organiser's page."
+
+[huis-van-hilde]
+name = "Huis van Hilde"
+url = "https://tickets.huisvanhilde.nl/nl/event/tickets"
+city = "Castricum"
+topics = ["archaeology"]
+active = true
+notes = "Ticket page with all lectures. The museum's website was renewed in December 2026: old addresses with /events/ no longer work, also those in search results. Its lectures have ids starting with archeo-nieuws."
 
 # --- Other ---
 [museon-omniversum]
