@@ -15,7 +15,7 @@ A scheduled Claude task runs every week in the night from Saturday to Sunday. It
 
 ## Data
 
-`data/sources.toml` – the sources, edited by hand. Set `active = false` to skip one.
+`data/sources.toml` – the sources, edited by hand. Set `active = false` to skip one. The scheduled task has the same addresses in its own instructions, because it may only open pages at night that are named there: when you add a source or change an address, have that task updated too.
 
 `data/lectures.json` – `updated` (date of the last run) and `lectures`, one block per event, all fields always present, `null` = not stated by the source (never guess):
 
@@ -32,7 +32,7 @@ A scheduled Claude task runs every week in the night from Saturday to Sunday. It
 | `language` | `nl`, `en` or `null` |
 | `price`, `registration`, `note` | short text in English |
 | `status` | `confirmed`, `tentative`, `full`, `cancelled` |
-| `url` | the event's own page if there is one. Open every new address before adding it, and each week those of the coming six weeks; replace a dead one (404 or empty page) by a page that works, if need be the organiser's agenda. An address from a search result or another agenda does not count as tested |
+| `url` | the event's own page if there is one. Open every new address before adding it, and each week those of the coming six weeks as far as this week's agendas link to them; replace a dead one (404 or empty page) by a page that works, if need be the organiser's agenda. An address from a search result or another agenda does not count as tested |
 | `first_seen`, `last_checked` | dates |
 
 `online` in the same file – free lectures to watch at any time (now HOVO's short videos), shown at the bottom of the page: `source`, `title`, `speaker`, `topics`, `language`, `url`, `first_seen`. Add new ones; remove one only if the video is gone.
