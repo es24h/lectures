@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-27",
  "lectures": [
   {
    "id": "allard-pierson-2026-12-23",
@@ -69,7 +69,7 @@
    "note": "",
    "url": "https://awn-archeologie.nl/agenda/activiteit/lezing-het-mysterie-van-forum-hadriani/",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "museon-omniversum-2027-01-04",
@@ -92,7 +92,7 @@
    "note": "",
    "url": "https://www.museon-omniversum.nl/agenda/lezingen/de-comeback-van-de-zwarte-neushoorn",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "diligentia-2027-01-04",
@@ -116,7 +116,7 @@
    "note": "Also as livestream (€3).",
    "url": "https://natuurwetenschappen-diligentia.nl/lezingen/programma/",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "allard-pierson-2027-01-06",
@@ -162,7 +162,7 @@
    "note": "Part of the series Meesterwerk Amsterdam; each lecture stands alone. Title translated.",
    "url": "https://www.museum.nl/en/stadsarchief-amsterdam/lecture/lezingenreeks-meesterwerk-amsterdam",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "museon-omniversum-2027-01-08",
@@ -208,7 +208,7 @@
    "note": "",
    "url": "https://www.museon-omniversum.nl/agenda/lezingen/hirado-en-zijn-haven-sporen-van-de-voc-in-het-japan-van-nu",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "archeo-nieuws-2027-01-12",
@@ -231,7 +231,7 @@
    "note": "",
    "url": "https://www.archeon.nl/nl/agenda/lezing-winterexpeditieeen-prehistorisch-avontuur.html",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "kring-minnaert-2027-01-12",
@@ -251,11 +251,11 @@
    "language": "nl",
    "price": null,
    "registration": "Non-members: email the secretary",
-   "status": "confirmed",
-   "note": "Her field: gravitational waves and compact objects. With Natuurkundig Gezelschap Utrecht.",
+   "status": "tentative",
+   "note": "Subject not final: probably gravitational waves, strong gravity and compact objects. With Natuurkundig Gezelschap Utrecht.",
    "url": "https://www.kringminnaert.nl/agenda/",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "allard-pierson-2027-01-13",
@@ -279,7 +279,7 @@
    "note": "Help to check AI images of builders at ancient Satricum.",
    "url": "https://www.allardpierson.nl/agenda/onderzoek-in-uitvoering-ai-in-archeologie-13-01",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "ex-oriente-lux-2027-01-13",
@@ -326,7 +326,7 @@
    "note": "",
    "url": "https://www.spui25.nl/programma/achter-gesloten-deuren-de-ontmoetingsplekken-van-de-elite",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "rmo-2027-01-14",
@@ -349,7 +349,7 @@
    "note": "Also as free livestream.",
    "url": "https://www.rmo.nl/uw-bezoek/activiteiten/echos-van-oud-egypte/",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "spui25-2027-01-14",
@@ -372,7 +372,7 @@
    "note": "The organiser gives the Aula as location, not its usual hall: check the address.",
    "url": "https://www.spui25.nl/programma/kastelen-een-avond-met-dan-jones",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "rmo-2027-01-15",
@@ -395,7 +395,7 @@
    "note": "",
    "url": "https://www.rmo.nl/uw-bezoek/activiteiten/kastelen/",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "pannekoek-2027-01-15",
@@ -418,7 +418,7 @@
    "note": "On Be stars.",
    "url": "https://api.uva.nl/nl/evenement/2027/01/sterrenkijkavond-januari",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "sterrenwacht-mn-2027-01-15",
@@ -441,7 +441,7 @@
    "note": "",
    "url": "https://sterrenwacht-mn.nl/agenda-item/exoplaneten-en-de-zoektocht-naar-buitenaards-leven/",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "archeo-nieuws-2027-01-17",
@@ -511,7 +511,7 @@
    "note": "",
    "url": "https://www.museon-omniversum.nl/agenda/lezingen/dynamiek-en-conservatisme-wenen-in-de-19e-en-20e-eeuw",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "diligentia-2027-01-18",
@@ -534,7 +534,7 @@
    "note": "Also as livestream (€3).",
    "url": "https://natuurwetenschappen-diligentia.nl/lezingen/programma/",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "boerhaave-2027-01-19",
@@ -558,7 +558,7 @@
    "note": "Doors 15:00, drinks until 18:00. Speakers to be announced.",
    "url": "https://www.rijksmuseumboerhaave.nl/activiteiten/tech-talk",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "allard-pierson-2027-01-20",
@@ -581,7 +581,7 @@
    "note": "Help to process finds from a Roman villa.",
    "url": "https://www.allardpierson.nl/agenda/vindplaats-live-archeohotspot-romeinen-in-limburg-20-01-2",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "spui25-2027-01-20",
@@ -605,7 +605,7 @@
    "note": "",
    "url": "https://www.spui25.nl/programma/het-gas-de-impact-en-de-lessen",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "science-cocktails-2027-01-20",
@@ -629,7 +629,7 @@
    "note": "Doors 19:00, live music 19:30, talk 20:30.",
    "url": "https://www.paradiso.nl/programma/science-cocktails-the-science-of-the-new/2959382",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "boerhaave-2027-01-21",
@@ -653,7 +653,7 @@
    "note": "Drinks until 19:30. Also as free livestream.",
    "url": "https://www.rijksmuseumboerhaave.nl/activiteiten/lorentz-lecture---are-we-wired-to-overeat--",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "rmo-2027-01-21",
@@ -677,7 +677,7 @@
    "note": "",
    "url": "https://www.rmo.nl/uw-bezoek/activiteiten/vikingverhalen/",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "ex-oriente-lux-2027-01-21",
@@ -728,7 +728,7 @@
    "note": "Goes ahead only with at least 55 participants.",
    "url": "https://www.museon-omniversum.nl/agenda/lezingen/sterrenkunde-met-govert-schilling/",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "spui25-2027-01-21",
@@ -751,7 +751,7 @@
    "note": "",
    "url": "https://www.spui25.nl/programma/gender-seksualiteit-en-geweld-filosofie-in-de-nasleep-van-het-pelicot-proces",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "sterrenwacht-mn-2027-01-22",
@@ -774,7 +774,7 @@
    "note": "",
    "url": "https://sterrenwacht-mn.nl/agenda-item/kijkavond-supermaan/",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "museon-omniversum-2027-01-25",
@@ -797,7 +797,7 @@
    "note": "",
    "url": "https://www.museon-omniversum.nl/agenda/lezingen/het-wilde-argentinie-een-reis-door-ongerepte-argentijnse-natuur",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "ex-oriente-lux-2027-01-25",
@@ -843,7 +843,7 @@
    "note": "",
    "url": "https://www.volkssterrenwachtamsterdam.nl/index.php/lectures",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "kring-minnaert-2027-01-26",
@@ -866,7 +866,7 @@
    "note": "The source says 26 January 2026, probably a typo for 2027.",
    "url": "https://www.kringminnaert.nl/agenda/",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "allard-pierson-2027-01-27",
@@ -889,7 +889,7 @@
    "note": "",
    "url": "https://www.allardpierson.nl/agenda/vindplaats-live-de-aeneas-schaal-2",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "allard-pierson-2027-01-27-2",
@@ -913,7 +913,7 @@
    "note": "AI images of the building of the temple at Satricum.",
    "url": "https://www.allardpierson.nl/agenda/eindpresentatie-vindplaats-live-ai-in-archeologie",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "spui25-2027-01-27",
@@ -937,7 +937,7 @@
    "note": "",
    "url": "https://www.spui25.nl/programma/de-biografie-in-psychoanalyse-frank-martinus-arion-1936-2015",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "spui25-2027-01-28",
@@ -961,7 +961,7 @@
    "note": "",
    "url": "https://www.spui25.nl/programma/strategizing-economic-security-and-high-tech-autonomy-in-east-asia-zooming-in-on-taiwan",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "rmo-2027-01-28",
@@ -984,7 +984,7 @@
    "note": "Panel at 19:30, games from 20:00.",
    "url": "https://www.rmo.nl/uw-bezoek/activiteiten/game-night-ancient-egypt/",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "allard-pierson-2027-01-29",
@@ -1030,7 +1030,7 @@
    "note": "Part of the series Meesterwerk Amsterdam; each lecture stands alone.",
    "url": "https://www.museum.nl/en/stadsarchief-amsterdam/lecture/lezingenreeks-meesterwerk-amsterdam",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "sterrenwacht-mn-2027-01-29",
@@ -1054,7 +1054,7 @@
    "note": "Venue not listed in the agenda: check the event page.",
    "url": "https://sterrenwacht-mn.nl/agenda-item/lezing-antikythera-mechanisme-het-2000-jaar-oude-griekse-astronomische-klokwerk/",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "teylers-2027-01-31",
@@ -1078,7 +1078,7 @@
    "note": "Winter lecture on certainty in the history of science.",
    "url": "https://teylersmuseum.nl/nl/zien-en-doen/winterlezingen-2026-2027",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "diligentia-2027-02-01",
@@ -1102,7 +1102,7 @@
    "note": "Also as livestream (€3).",
    "url": "https://natuurwetenschappen-diligentia.nl/lezingen/programma/",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "archeo-nieuws-2027-02-02",
@@ -1125,7 +1125,7 @@
    "note": "",
    "url": "https://www.archeon.nl/agenda/lezing-middeleeuwse-misdaadpodcast.html",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "spui25-2027-02-03",
@@ -1148,7 +1148,7 @@
    "note": "",
    "url": "https://www.spui25.nl/programma/pursuing-accountability-for-international-crimes-in-ukraine",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "boerhaave-2027-02-05",
@@ -1172,7 +1172,7 @@
    "note": "On the rise of modern science in the 19th-century Netherlands.",
    "url": "https://www.rijksmuseumboerhaave.nl/activiteiten/boekpresentatie-ad-maas---de-onderzoekers",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "awn-2027-02-07",
@@ -1195,7 +1195,7 @@
    "note": "",
    "url": "https://awn-archeologie.nl/agenda/activiteit/hip-lezing-van-berenvel-tot-hellevenster/",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "museon-omniversum-2027-02-08",
@@ -1218,7 +1218,7 @@
    "note": "",
    "url": "https://www.museon-omniversum.nl/agenda/lezingen/het-huijs-int-bosch-historie-van-huis-ten-bosch",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "spui25-2027-02-08",
@@ -1241,7 +1241,7 @@
    "note": "",
    "url": "https://www.spui25.nl/programma/make-them-stop-you-sarah-schulman-on-solidarity-activism-and-justice",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "spui25-2027-02-09",
@@ -1265,7 +1265,7 @@
    "note": "",
    "url": "https://www.spui25.nl/programma/ai-driven-global-security-governance-risks-and-the-law",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "archeo-nieuws-2027-02-10",
@@ -1311,7 +1311,7 @@
    "note": "",
    "url": "https://www.spui25.nl/programma/over-internationale-adoptie-en-zaaddonatie",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "stadsarchief-2027-02-11",
@@ -1334,7 +1334,7 @@
    "note": "Part of the series Meesterwerk Amsterdam; each lecture stands alone. Title translated.",
    "url": "https://www.museum.nl/en/stadsarchief-amsterdam/lecture/lezingenreeks-meesterwerk-amsterdam",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "sterrenwacht-mn-2027-02-12",
@@ -1345,7 +1345,7 @@
    "start": "2027-02-12T20:00",
    "end": "2027-02-12T22:00",
    "sessions": null,
-   "venue": null,
+   "venue": "Sterrenwacht Midden-Nederland, Schothorsterlaan 27",
    "city": "Amersfoort",
    "topics": [
     "astronomy"
@@ -1354,10 +1354,10 @@
    "price": null,
    "registration": null,
    "status": "confirmed",
-   "note": "Venue not listed in the agenda: check the event page.",
+   "note": null,
    "url": "https://sterrenwacht-mn.nl/agenda-item/7914/",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "sterrenwacht-mn-2027-02-13",
@@ -1380,7 +1380,7 @@
    "note": "Venue not listed in the agenda: check the event page.",
    "url": "https://sterrenwacht-mn.nl/agenda-item/kijkavond-orion/",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "museon-omniversum-2027-02-15",
@@ -1403,7 +1403,7 @@
    "note": "",
    "url": "https://www.museon-omniversum.nl/agenda/lezingen/de-japanse-tuin-in-park-clingendael",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "ex-oriente-lux-2027-02-15",
@@ -1449,7 +1449,7 @@
    "note": "Two short talks and a pub quiz, age 16+. Doors 19:00, drinks until 21:45. Speakers to be announced.",
    "url": "https://www.rijksmuseumboerhaave.nl/activiteiten/boerhaave-borrelt---3-astronomy-on-tap",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "diligentia-2027-02-15",
@@ -1472,7 +1472,7 @@
    "note": "Also as livestream (€3).",
    "url": "https://natuurwetenschappen-diligentia.nl/lezingen/programma/",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "kring-minnaert-2027-02-16",
@@ -1495,7 +1495,7 @@
    "note": "",
    "url": "https://www.kringminnaert.nl/agenda/",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "ex-oriente-lux-2027-02-22",
@@ -1542,7 +1542,7 @@
    "note": "",
    "url": "https://www.volkssterrenwachtamsterdam.nl/index.php/lectures",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "diligentia-2027-03-01",
@@ -1566,7 +1566,7 @@
    "note": "Also as livestream (€3).",
    "url": "https://natuurwetenschappen-diligentia.nl/lezingen/programma/",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "archeo-nieuws-2027-03-02",
@@ -1589,7 +1589,7 @@
    "note": "",
    "url": "https://www.archeon.nl/nl/agenda/lezing-bierbrouwen-prehistorie.html",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "stadsarchief-2027-03-03",
@@ -1612,7 +1612,7 @@
    "note": "Part of the series Meesterwerk Amsterdam; each lecture stands alone. Title translated.",
    "url": "https://www.museum.nl/en/stadsarchief-amsterdam/lecture/lezingenreeks-meesterwerk-amsterdam",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "teylers-2027-03-07",
@@ -1636,7 +1636,7 @@
    "note": "",
    "url": "https://teylersmuseum.nl/nl/zien-en-doen/winterlezingen-2026-2027",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "archeo-nieuws-2027-03-11",
@@ -1682,7 +1682,7 @@
    "note": "Friday evening only. Dome tours every hour from 19:00 to 22:00; observing if the sky is clear.",
    "url": "https://api.uva.nl/nl/evenement/2027/03/lskd27",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "volkssterrenwacht-amsterdam-2027-03-12",
@@ -1729,7 +1729,7 @@
    "note": "Venue not listed in the agenda: check the event page.",
    "url": "https://sterrenwacht-mn.nl/agenda-item/lezing-artificiele-intelligentie-in-de-sterrenkunde/",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "volkssterrenwacht-amsterdam-2027-03-13",
@@ -1775,7 +1775,7 @@
    "note": "Venue not listed in the agenda: check the event page.",
    "url": "https://sterrenwacht-mn.nl/agenda-item/kijkavond-mars-en-jupiter/",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "diligentia-2027-03-15",
@@ -1798,7 +1798,7 @@
    "note": "Also as livestream (€3).",
    "url": "https://natuurwetenschappen-diligentia.nl/lezingen/programma/",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "ex-oriente-lux-2027-03-18",
@@ -1844,7 +1844,7 @@
    "note": "",
    "url": "https://www.volkssterrenwachtamsterdam.nl/index.php/lectures",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "ex-oriente-lux-2027-03-24",
@@ -1890,7 +1890,7 @@
    "note": "Short lecture, followed by the annual members' meeting.",
    "url": "https://www.kringminnaert.nl/agenda/",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "diligentia-2027-04-05",
@@ -1913,7 +1913,7 @@
    "note": "Also as livestream (€3).",
    "url": "https://natuurwetenschappen-diligentia.nl/lezingen/programma/",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "archeo-nieuws-2027-04-08",
@@ -1960,7 +1960,7 @@
    "note": "Venue not listed in the agenda: check the event page.",
    "url": "https://sterrenwacht-mn.nl/agenda-item/lezing-sterrenkunde-in-de-arabisch-islamitische-traditie/",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "ex-oriente-lux-2027-04-12",
@@ -2006,7 +2006,7 @@
    "note": "Also as livestream (€3). Speaker to be announced.",
    "url": "https://natuurwetenschappen-diligentia.nl/lezingen/programma/",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "volkssterrenwacht-amsterdam-2027-04-19",
@@ -2029,7 +2029,7 @@
    "note": "",
    "url": "https://www.volkssterrenwachtamsterdam.nl/index.php/lectures",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "science-cocktails-2027-04-20",
@@ -2053,7 +2053,7 @@
    "note": "Doors 19:00, talk 20:30.",
    "url": "https://www.scienceandcocktails.org/en/events/amsterdam/fungal-networks-and-the-wave-nature-of-life-science-cocktails-fungal-networks-and-the-wave-nature-of-life",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "kring-minnaert-2027-04-20",
@@ -2077,7 +2077,7 @@
    "note": "",
    "url": "https://www.kringminnaert.nl/agenda/",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "ex-oriente-lux-2027-04-21",
@@ -2146,7 +2146,7 @@
    "note": "Venue not listed in the agenda: check the event page.",
    "url": "https://sterrenwacht-mn.nl/agenda-item/lezing-planeten-bouwen-in-het-heelal-2/",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "sterrenwacht-mn-2027-06-18",
@@ -2170,7 +2170,7 @@
    "note": "Venue not listed in the agenda: check the event page.",
    "url": "https://sterrenwacht-mn.nl/agenda-item/lezing-drone-ondersteund-planeetonderzoek/",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "volkssterrenwacht-amsterdam-2027-09-20",
@@ -2194,7 +2194,7 @@
    "note": "",
    "url": "https://www.volkssterrenwachtamsterdam.nl/index.php/lectures/lecture202709",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "sg-utrecht-2027-09-24",
@@ -2217,7 +2217,7 @@
    "note": "Festival combining science, art, music and film.",
    "url": "https://www.sg.uu.nl/agenda/2027/betweter-festival-2027",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "volkssterrenwacht-amsterdam-2027-10-18",
@@ -2240,7 +2240,7 @@
    "note": "Speaker and subject follow in September.",
    "url": "https://www.volkssterrenwachtamsterdam.nl/index.php/lectures/lecture202710",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   },
   {
    "id": "volkssterrenwacht-amsterdam-2027-11-22",
@@ -2263,7 +2263,7 @@
    "note": "Speaker and subject follow in September.",
    "url": "https://www.volkssterrenwachtamsterdam.nl/index.php/lectures/lecture202711",
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-27"
   }
  ],
  "online": [

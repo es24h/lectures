@@ -164,7 +164,7 @@ url = "https://www.exorientelux.nl/lezingen/"
 city = ""
 topics = ["archaeology"]
 active = true
-notes = "National: keep only cities within the region."
+notes = "National: keep only cities within the region. On 27 December 2026 WebFetch gave a copy from 2019: check the years before using anything."
 
 [klassiek-verbond]
 name = "Nederlands Klassiek Verbond"
@@ -172,7 +172,7 @@ url = "https://nederlandsklassiekverbond.nl/afdelingen-agenda/"
 city = ""
 topics = ["archaeology"]
 active = true
-notes = "National. Could not be fetched in December 2026; try again, and use web search if it still fails. The date stands above its title."
+notes = "National. Could not be fetched in December 2026; try again, and use web search if it still fails (on 27 December 2026 that gave nothing either). The date stands above its title."
 
 [awn]
 name = "AWN"
