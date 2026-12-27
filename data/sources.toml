@@ -69,6 +69,14 @@ topics = ["physics"]
 active = true
 notes = "Page has a browser check, so it cannot be read. Joint lectures are on Kring Minnaert's agenda."
 
+[ngl]
+name = "Natuurwetenschappelijk Gezelschap Leiden"
+url = "https://www.universiteitleiden.nl/wiskunde-en-natuurwetenschappen/natuurwetenschappelijk-gezelschap-leiden/activiteiten"
+city = "Leiden"
+topics = ["physics", "astronomy", "chemistry", "biology"]
+active = true
+notes = "Thursdays 20:00-21:00, free, also for non-members; registration required. Times and room are on each lecture's own page."
+
 [diligentia]
 name = "Diligentia"
 url = "https://natuurwetenschappen-diligentia.nl/lezingen/programma/"

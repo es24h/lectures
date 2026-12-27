@@ -1498,6 +1498,30 @@
    "last_checked": "2026-12-27"
   },
   {
+   "id": "ngl-2027-02-18",
+   "source": "ngl",
+   "type": "lecture",
+   "title": "Exploring the Dark Universe with Euclid",
+   "speaker": "Alessandra Silvestri",
+   "start": "2027-02-18T20:00",
+   "end": "2027-02-18T21:00",
+   "sessions": null,
+   "venue": "Gorlaeus Gebouw, Einsteinweg 55, room CM.1.26",
+   "city": "Leiden",
+   "topics": [
+    "astronomy",
+    "physics"
+   ],
+   "language": "en",
+   "price": "free",
+   "registration": "Required, form on the event page",
+   "status": "confirmed",
+   "note": "Can also be followed online.",
+   "url": "https://www.universiteitleiden.nl/agenda/2027/02/ngl-februari",
+   "first_seen": "2026-12-27",
+   "last_checked": "2026-12-27"
+  },
+  {
    "id": "ex-oriente-lux-2027-02-22",
    "source": "ex-oriente-lux",
    "type": "lecture",
@@ -1824,6 +1848,30 @@
    "last_checked": "2026-12-22"
   },
   {
+   "id": "ngl-2027-03-18",
+   "source": "ngl",
+   "type": "lecture",
+   "title": "Autonomous Soft Microrobots",
+   "speaker": "Daniela Kraft",
+   "start": "2027-03-18T20:00",
+   "end": "2027-03-18T21:00",
+   "sessions": null,
+   "venue": "Gorlaeus Gebouw, Einsteinweg 55, room CM.1.26",
+   "city": "Leiden",
+   "topics": [
+    "physics",
+    "technology"
+   ],
+   "language": null,
+   "price": "free",
+   "registration": "Required, form on the event page; not open yet",
+   "status": "confirmed",
+   "note": null,
+   "url": "https://www.universiteitleiden.nl/agenda/2027/03/ngl-maart",
+   "first_seen": "2026-12-27",
+   "last_checked": "2026-12-27"
+  },
+  {
    "id": "volkssterrenwacht-amsterdam-2027-03-22",
    "source": "volkssterrenwacht-amsterdam",
    "type": "lecture",
@@ -1984,6 +2032,29 @@
    "url": "https://www.exorientelux.nl/activiteit/tussen-jeruzalem-en-petra-joden-en-arabieren-in-de-grieks-romeinse-periode-5/",
    "first_seen": "2026-12-22",
    "last_checked": "2026-12-22"
+  },
+  {
+   "id": "ngl-2027-04-15",
+   "source": "ngl",
+   "type": "lecture",
+   "title": "Lecture, subject to be announced",
+   "speaker": null,
+   "start": "2027-04-15T20:00",
+   "end": "2027-04-15T21:00",
+   "sessions": null,
+   "venue": "Gorlaeus Gebouw, Einsteinweg 55, room CM.1.26",
+   "city": "Leiden",
+   "topics": [
+    "general"
+   ],
+   "language": null,
+   "price": "free",
+   "registration": "Required, form on the event page; not open yet",
+   "status": "tentative",
+   "note": "Speaker and subject follow. Can also be followed online.",
+   "url": "https://www.universiteitleiden.nl/agenda/2027/04/ngl-april",
+   "first_seen": "2026-12-27",
+   "last_checked": "2026-12-27"
   },
   {
    "id": "diligentia-2027-04-19",

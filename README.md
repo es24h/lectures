@@ -15,7 +15,7 @@ A scheduled Claude task runs every week in the night from Saturday to Sunday. It
 
 ## Data
 
-`data/sources.toml` – the sources, edited by hand. Set `active = false` to skip one. The scheduled task has the same addresses in its own instructions, because it may only open pages at night that are named there: when you add a source or change an address, have that task updated too.
+`data/sources.toml` – the sources, edited by hand. Set `active = false` to skip one. The scheduled task has the same addresses in its own instructions, each with a web search: at night it can only be sure to open pages that a search in the same run returned. When you add a source or change an address, have that task updated too.
 
 `data/lectures.json` – `updated` (date of the last run) and `lectures`, one block per event, all fields always present, `null` = not stated by the source (never guess):
 
